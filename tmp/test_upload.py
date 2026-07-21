@@ -2,6 +2,8 @@ import json
 import urllib.request
 import urllib.error
 
+import utils.transport
+import utils.session
 # 1. Login to get the current token
 login_url = "http://localhost:3000/api/admin/login"
 login_data = json.dumps({"username": "bincom_admin", "password": "BincomGenAIHacks2026!"}).encode("utf-8")
